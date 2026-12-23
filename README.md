@@ -12,7 +12,7 @@ increase in data centers?
 differ in terms of renewable electricity (including Biomass, Geothermal, Small Hydro,
 Solar PV , Solar-Thermal, and Wind types) capacity?
 
-## Data Source:
+## Data Source
 California Energy Commission
 
 ## Methods

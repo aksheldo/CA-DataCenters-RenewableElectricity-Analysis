@@ -1,4 +1,4 @@
-# California Data Centers & Renewable Energy Analysis
+# California Data Centers & Renewable Electricity Analysis
 
 ## Overview
 This analysis explores whether California's growing data center industry is accompanied by changes in renewable electricity generation and capacity, providing insights into the challenges of supporting technological development while advancing clean energy goals.
